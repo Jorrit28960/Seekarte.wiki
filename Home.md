@@ -10,3 +10,22 @@ Installier VS (Visual Studio)
 
 Add GitHub Extension to VS
 
+![](https://i.imgur.com/IJQ0eFf.png)
+![](https://i.imgur.com/SUWszHG.png)
+![](https://i.imgur.com/kpMdXen.png)
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX------Restart VS------XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+![](https://i.imgur.com/caMp8G0.png)
+![](https://i.imgur.com/DzrOB6l.png)
+
+Klone Project: https://github.com/Jorrit28960/Seekarte.git
+
+
+![](https://i.imgur.com/XH849Hk.png)
+![]()
+
+
+
+
+
