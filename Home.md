@@ -17,6 +17,10 @@ Add GitHub Extension to VS
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX------Restart VS------XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 ![](https://i.imgur.com/caMp8G0.png)
+
+Register at GitHub
+Send me your E-Mail Adresse from GitHub (Is needed for pushing code to GitHub)
+
 ![](https://i.imgur.com/DzrOB6l.png)
 
 Klone Project: https://github.com/Jorrit28960/Seekarte.git
