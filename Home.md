@@ -20,7 +20,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX------Restart VS------XXXXXXXXXXXXXXXXXXXXXX
 
 Register at GitHub
 
-Send me your E-Mail Adresse from GitHub (Is needed for pushing code to GitHub)
+Send me your Username from GitHub (Is needed for pushing code to GitHub)
 
 ![](https://i.imgur.com/DzrOB6l.png)
 
